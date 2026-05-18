@@ -1,0 +1,23 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <!-- Balochi Desert/Lamb influence -->
+    <path
+        android:fillColor="@color/accent_amber"
+        android:pathData="M0,80 Q25,60 50,80 Q75,100 100,80 L100,100 L0,100 Z" />
+    <!-- Roasting Lamb/Sajji skewers concept -->
+    <path
+        android:strokeColor="@color/primary_dark"
+        android:strokeWidth="3"
+        android:pathData="M40,30 L60,70" />
+    <path
+        android:strokeColor="@color/primary_dark"
+        android:strokeWidth="3"
+        android:pathData="M60,30 L40,70" />
+    <!-- Flame -->
+    <path
+        android:fillColor="#FF4500"
+        android:pathData="M50,50 Q60,40 50,20 Q40,40 50,50" />
+</vector>

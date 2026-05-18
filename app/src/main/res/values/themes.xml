@@ -1,0 +1,44 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Premium Material 3 Inspired Theme -->
+    <style name="Theme.RecipeApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/primary_sage</item>
+        <item name="colorOnPrimary">@color/text_white</item>
+        <item name="colorPrimaryContainer">@color/secondary_cream</item>
+        <item name="colorOnPrimaryContainer">@color/primary_sage</item>
+
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/accent_amber</item>
+        <item name="colorOnSecondary">@color/surface_white</item>
+
+        <!-- Background & Surface -->
+        <item name="android:windowBackground">@color/background_light</item>
+        <item name="colorSurface">@color/surface_white</item>
+        <item name="colorOnSurface">@color/text_charcoal</item>
+
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">@color/background_light</item>
+        <item name="android:windowLightStatusBar">true</item>
+
+        <!-- Navigation bar color. -->
+        <item name="android:navigationBarColor">@android:color/white</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">true</item>
+
+        <!-- Typography & Components -->
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:editTextColor">#FF000000</item>
+        <item name="android:textColor">#FF000000</item>
+        <item name="android:textColorHint">#88000000</item>
+
+        <!-- Bottom Navigation Customization -->
+        <item name="bottomNavigationStyle">@style/Widget.App.BottomNavigationView</item>
+    </style>
+
+    <style name="Widget.App.BottomNavigationView" parent="Widget.Material3.BottomNavigationView">
+        <item name="backgroundTint">@android:color/white</item>
+        <item name="itemIconTint">@drawable/bottom_nav_selector</item>
+        <item name="itemTextColor">@drawable/bottom_nav_selector</item>
+        <item name="itemRippleColor">@color/shadow_subtle</item>
+        <item name="itemActiveIndicatorStyle">@null</item>
+    </style>
+</resources>

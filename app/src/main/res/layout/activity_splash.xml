@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_light"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <!-- Premium Logo -->
+        <ImageView
+            android:id="@+id/logo_image"
+            android:layout_width="140dp"
+            android:layout_height="140dp"
+            android:src="@drawable/ic_snapdish_logo"
+            android:contentDescription="@string/app_name" />
+
+        <!-- Brand Name -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="@string/snap_dish"
+            android:textColor="@color/primary_sage"
+            android:textSize="32sp"
+            android:letterSpacing="0.05"
+            android:fontFamily="serif"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/smart_cook"
+            android:textColor="@color/accent_amber"
+            android:textSize="14sp"
+            android:letterSpacing="0.3"
+            android:textAllCaps="true"
+            android:fontFamily="sans-serif-light" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/ai_pantry_assistant"
+            android:textColor="@color/text_muted"
+            android:textSize="12sp"
+            android:fontFamily="sans-serif-condensed" />
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="32dp"
+        android:text="@string/cloud_project_footer"
+        android:textColor="@color/text_muted"
+        android:textSize="12sp"
+        android:letterSpacing="0.2" />
+
+</RelativeLayout>

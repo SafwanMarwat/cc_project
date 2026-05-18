@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Active / Selected icon color -->
+    <item android:color="@color/primary_sage" android:state_checked="true" />
+    <item android:color="@color/primary_sage" android:state_selected="true" />
+    <!-- Inactive / Unselected icon color - Using darker charcoal for guaranteed visibility -->
+    <item android:color="@color/text_charcoal" />
+</selector>

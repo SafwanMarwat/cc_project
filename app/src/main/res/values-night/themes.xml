@@ -1,0 +1,43 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Premium Dark Theme (Material 3) -->
+    <style name="Theme.RecipeApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/primary_sage</item>
+        <item name="colorOnPrimary">@color/background_light</item>
+        <item name="colorPrimaryContainer">@color/primary_dark</item>
+        <item name="colorOnPrimaryContainer">@color/secondary_cream</item>
+
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/accent_amber</item>
+        <item name="colorOnSecondary">@color/primary_dark</item>
+
+        <!-- Background & Surface (Dark Palette) -->
+        <item name="android:windowBackground">#1A1C19</item>
+        <item name="colorSurface">#222521</item>
+        <item name="colorOnSurface">@color/secondary_cream</item>
+
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">#1A1C19</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+        <!-- Navigation bar color. -->
+        <item name="android:navigationBarColor">#1A1C19</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">false</item>
+
+        <!-- Typography & Components -->
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:editTextColor">#FF000000</item>
+        <item name="android:textColor">#FF000000</item>
+        <item name="android:textColorHint">#88000000</item>
+
+        <!-- Bottom Navigation Customization -->
+        <item name="bottomNavigationStyle">@style/Widget.App.BottomNavigationView</item>
+    </style>
+
+    <style name="Widget.App.BottomNavigationView" parent="Widget.Material3.BottomNavigationView">
+        <item name="backgroundTint">#222521</item>
+        <item name="itemIconTint">@drawable/bottom_nav_selector</item>
+        <item name="itemTextColor">@drawable/bottom_nav_selector</item>
+        <item name="itemRippleColor">#333630</item>
+    </style>
+</resources>

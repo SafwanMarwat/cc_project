@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_light"
+    android:orientation="vertical"
+    android:padding="32dp"
+    android:gravity="center">
+
+    <ImageView
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:src="@drawable/ic_snapdish_logo"
+        android:layout_marginBottom="16dp"
+        android:contentDescription="@string/app_name" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/snap_dish"
+        android:textColor="@color/primary_sage"
+        android:textSize="28sp"
+        android:fontFamily="serif"
+        android:textStyle="bold"
+        android:layout_marginBottom="4dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/create_account_hint"
+        android:textColor="@color/text_muted"
+        android:textSize="14sp"
+        android:layout_marginBottom="32dp" />
+
+    <EditText
+        android:id="@+id/email"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:hint="@string/email"
+        android:background="@drawable/rounded_input"
+        android:paddingHorizontal="20dp"
+        android:textColor="#FF000000"
+        android:textColorHint="#88000000"
+        android:inputType="textEmailAddress"
+        android:autofillHints="emailAddress" />
+
+    <EditText
+        android:id="@+id/password"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:hint="@string/password"
+        android:background="@drawable/rounded_input"
+        android:paddingHorizontal="20dp"
+        android:textColor="#FF000000"
+        android:textColorHint="#88000000"
+        android:inputType="textPassword"
+        android:layout_marginTop="16dp"
+        android:autofillHints="password" />
+
+    <Button
+        android:id="@+id/registerButton"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="@string/create_account_btn"
+        android:textAllCaps="false"
+        android:letterSpacing="0.05"
+        android:textColor="@color/text_white"
+        android:backgroundTint="@color/primary_sage"
+        android:layout_marginTop="32dp"
+        android:background="@drawable/rounded_button" />
+
+</LinearLayout>

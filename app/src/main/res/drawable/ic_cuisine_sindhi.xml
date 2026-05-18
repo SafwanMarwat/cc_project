@@ -1,0 +1,25 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <!-- Ajrak-inspired geometric pattern -->
+    <path
+        android:fillColor="#880000"
+        android:pathData="M10,10 H90 V90 H10 Z" />
+    <path
+        android:fillColor="@color/text_white"
+        android:pathData="M50,20 L60,40 L80,50 L60,60 L50,80 L40,60 L20,50 L40,40 Z" />
+    <path
+        android:fillColor="@color/accent_amber"
+        android:pathData="M25,25 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+    <path
+        android:fillColor="@color/accent_amber"
+        android:pathData="M75,25 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+    <path
+        android:fillColor="@color/accent_amber"
+        android:pathData="M75,75 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+    <path
+        android:fillColor="@color/accent_amber"
+        android:pathData="M25,75 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+</vector>

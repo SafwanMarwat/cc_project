@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="8dp"
+    android:gravity="start">
+
+    <ImageView
+        android:id="@+id/botIcon"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:src="@drawable/ic_snapdish_logo"
+        android:layout_marginEnd="8dp"
+        android:layout_gravity="bottom" />
+
+    <TextView
+        android:id="@+id/botMessageText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="12dp"
+        android:maxWidth="260dp"
+        android:background="@drawable/bg_bot_msg"
+        android:textColor="@color/text_white"
+        android:lineSpacingExtra="2dp"
+        android:textSize="14sp"/>
+</LinearLayout>

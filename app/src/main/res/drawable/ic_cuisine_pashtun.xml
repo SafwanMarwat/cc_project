@@ -1,0 +1,17 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <!-- Pakol-inspired identity (stylized cap/dish) -->
+    <path
+        android:fillColor="@color/primary_sage"
+        android:pathData="M20,60 Q50,45 80,60 L80,65 Q50,50 20,65 Z" />
+    <path
+        android:fillColor="@color/accent_amber"
+        android:pathData="M30,55 Q50,40 70,55 L70,58 Q50,43 30,58 Z" />
+    <!-- Mountain influence -->
+    <path
+        android:fillColor="@color/primary_dark"
+        android:pathData="M10,80 L30,40 L50,80 L70,30 L90,80 Z" />
+</vector>

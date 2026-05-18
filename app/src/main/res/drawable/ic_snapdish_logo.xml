@@ -1,0 +1,21 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Minimalist Lens + Leaf Concept -->
+    <!-- Outer Lens Ring -->
+    <path
+        android:fillColor="@color/primary_sage"
+        android:pathData="M12,2C6.48,2 2,6.48 2,12s4.48,10 10,10s10,-4.48 10,-10S17.52,2 12,2zM12,20c-4.41,0 -8,-3.59 -8,-8s3.59,-8 8,-8s8,3.59 8,8S16.41,20 12,20z" />
+
+    <!-- Stylized Leaf (Growth/Intelligence) inside -->
+    <path
+        android:fillColor="@color/primary_sage"
+        android:pathData="M12,7c0,0 -4,2.5 -4,6c0,2.21 1.79,4 4,4s4,-1.79 4,-4C16,9.5 12,7 12,7zM12,15.5c-1.38,0 -2.5,-1.12 -2.5,-2.5c0,-1.38 2.5,-3.5 2.5,-3.5s2.5,2.12 2.5,3.5C14.5,14.38 13.38,15.5 12,15.5z" />
+
+    <!-- AI Intelligence Spark -->
+    <path
+        android:fillColor="@color/accent_amber"
+        android:pathData="M19,7l-1.26,2.74L15,11l2.74,1.26L19,15l1.26,-2.74L23,11l-2.74,-1.26z" />
+</vector>

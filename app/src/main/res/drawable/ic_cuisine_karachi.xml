@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <!-- Teen Talwar inspired identity -->
+    <path
+        android:fillColor="@color/text_muted"
+        android:pathData="M20,90 L80,90 L70,80 L30,80 Z" />
+    <!-- Three Swords -->
+    <path
+        android:fillColor="@color/primary_sage"
+        android:pathData="M30,80 L35,20 L40,80 Z" />
+    <path
+        android:fillColor="@color/primary_sage"
+        android:pathData="M47,80 L50,15 L53,80 Z" />
+    <path
+        android:fillColor="@color/primary_sage"
+        android:pathData="M60,80 L65,20 L70,80 Z" />
+    <!-- Street food bowl -->
+    <path
+        android:fillColor="@color/accent_amber"
+        android:pathData="M40,75 Q50,85 60,75 Z" />
+</vector>

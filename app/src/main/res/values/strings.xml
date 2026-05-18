@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">SnapDish SmartCook</string>
+    <string name="snap_dish">SnapDish</string>
+    <string name="smart_cook">SmartCook</string>
+    <string name="ai_pantry_assistant">AI Powered Pantry Assistant</string>
+    <string name="cloud_project_footer">CLOUD COMPUTING PROJECT 2026</string>
+    <string name="ask_ai">Ask AI</string>
+    <string name="blog">Blog</string>
+    <string name="sign_in_hint">Sign in to your assistant</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="sign_in">Sign In</string>
+    <string name="create_account_link">New here? Create Account</string>
+    <string name="create_account_hint">Create your assistant account</string>
+    <string name="create_account_btn">Create Account</string>
+    <string name="ai_smart_assistant">AI Smart Assistant</string>
+    <string name="ask_anything">Ask me anything...</string>
+    <string name="discover_recipes">Discover recipes...</string>
+    <string name="saved_recipes">Saved Recipes</string>
+    <string name="api_url">95bce7161d0c491c801a3b0cce80a33c</string>
+
+    <!-- Removed tags array as we now handle it through the Navigation Drawer -->
+
+    <string name="navigation_drawer_open">Open drawer</string>
+    <string name="navigation_drawer_close">Close drawer</string>
+</resources>

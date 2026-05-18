@@ -1,0 +1,26 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <!-- Traditional Punjabi/Wheat aesthetic -->
+    <path
+        android:fillColor="@color/accent_amber"
+        android:pathData="M50,10 C55,30 45,50 50,90"
+        android:strokeWidth="2"
+        android:strokeColor="@color/primary_sage" />
+    <!-- Wheat stalks -->
+    <path
+        android:fillColor="@color/accent_amber"
+        android:pathData="M50,20 L55,15 L50,10 L45,15 Z" />
+    <path
+        android:fillColor="@color/accent_amber"
+        android:pathData="M50,35 L58,30 L50,25 L42,30 Z" />
+    <path
+        android:fillColor="@color/accent_amber"
+        android:pathData="M50,50 L60,45 L50,40 L40,45 Z" />
+    <!-- Handi/Clay pot -->
+    <path
+        android:fillColor="#A0522D"
+        android:pathData="M30,80 Q50,95 70,80 L65,70 Q50,75 35,70 Z" />
+</vector>
