@@ -17,7 +17,7 @@ import retrofit2.http.*;
 
 public class RequestManager {
     private static final String BASE_URL = "https://api.spoonacular.com/";
-    private static final String API_KEY = "cd38d62ed0bb42ae938d170cf2fcaba5";
+    private static final String API_KEY = BuildConfig.SPOONACULAR_API_KEY;
 
     private final Retrofit retrofit;
 

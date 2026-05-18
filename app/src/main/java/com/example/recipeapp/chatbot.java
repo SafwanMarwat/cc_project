@@ -16,7 +16,7 @@ public class chatbot extends AppCompatActivity {
     private EditText userInput;
     private View typingDotsView;
     private final OkHttpClient client = new OkHttpClient();
-    private final String apiKey = "REPLACED_FOR_GITHUB_SECURITY";
+    private final String apiKey = BuildConfig.GROQ_API_KEY;
     private final String endpoint = "https://api.groq.com/openai/v1/chat/completions";
     private final List<JsonObject> messageHistory = new ArrayList<>();
 
